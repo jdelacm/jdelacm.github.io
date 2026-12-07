@@ -1,0 +1,90 @@
+\documentclass[11pt]{article}
+
+\usepackage[letterpaper, margin=1in]{geometry}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textbf{Jorge de la Cal Medina}}
+\fancyhead[R]{December 2026}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\headheight}{14pt}
+
+\setlength{\parindent}{0.35in}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+
+\newcommand{\cvsection}[1]{%
+  \par\vspace{15.5pt}%
+  \noindent\textbf{#1}\par\vspace{6pt}\nopagebreak
+}
+
+\newenvironment{entries}{%
+  \noindent\begin{tabular}{@{}p{94.8pt}@{}>{\raggedright\arraybackslash}p{\dimexpr\linewidth-94.8pt\relax}@{}}%
+}{%
+  \end{tabular}\par
+}
+
+\begin{document}
+
+\cvsection{CONTACT INFORMATION}
+\leavevmode
+\begin{tabular}{@{}p{240pt}@{}p{\dimexpr\linewidth-\parindent-240pt\relax}@{}}
+Birthdate: 24. April 1995 & Email: \href{mailto:j.delacalmedina@uva.nl}{j.delacalmedina@uva.nl} \\
+Nationality: Spanish--German--Swiss & Website: \href{https://jdelacm.github.io}{jdelacm.github.io}
+\end{tabular}
+
+\cvsection{RESEARCH INTERESTS}
+Econometrics, macroeconomics, and industrial organization.
+
+\cvsection{EDUCATION}
+\begin{entries}
+2024--2028 & PhD Economics at University of Amsterdam. \\
+2022--2024 & MPhil Economics at Tinbergen Institute (Advanced Econometrics track). \\
+2019--2021 & MA Economics at University of Z\"urich (\textit{magna cum laude}). \\
+2018--2019 & MSc in Philosophy of Science at London School of Economics and Political Science (\textit{with distinction}). \\
+2013--2017 & BA Economics at University of Z\"urich (\textit{magna cum laude}). \\
+Spring 2017 & Erasmus semester at Humboldt--University of Berlin. \\
+\end{entries}
+
+\cvsection{WORKING PAPERS}
+``Weak Identification Robust Methods for Production Function Estimation.''
+
+\cvsection{SELECTED WORK IN PROGRESS}
+``Robust Monetary Policy under Weak Identification.''
+
+``Heterogeneous Firms Model with Capital Accumulation and Endogenous Entry and Exit.''
+
+\cvsection{TEACHING}
+International Money and Finance at University of Amsterdam (BSc level), Teaching Assistant.
+
+Advanced Econometrics I at Tinbergen Institute (PhD level), Teaching Assistant.
+
+\cvsection{WORK EXPERIENCE}
+\begin{entries}
+Since 2026 & PhD Trainee at the European Central Bank, Frankfurt. \\
+2023--2024 & Research Assistant for Prof.\ Sabien Dobbelaere (Industrial Organization). \\
+2022--2024 & Economic Affairs Consultant at ECLAC United Nations, Santiago de Chile. \\
+2020--2021 & Research Assistant for Prof.\ Rainer Winkelmann (Econometrics), University~of Z\"urich. \\
+Fall 2020 & Research Assistant for Prof.\ Jakub Steiner (Microeconomics), University~of Z\"urich. \\
+Summer 2018 & Volunteer Development at NePals e.V., Nepal. \\
+Winter 2017 & Economic Analysis Intern at German Institute for Economic Research (DIW), Berlin. \\
+\end{entries}
+
+\newpage
+\cvsection{CONFERENCES AND SEMINARS}
+\begin{entries}
+2026 & Conferences: International Industrial Organization Conference (IIOC), International Association of Applied Econometrics (IAAE). \\
+2025 & Conferences: International Association of Applied Econometrics (IAAE), International Panel Data Conference (IPDC), European Economic Association (EEA), European Association for Research in Industrial Economics (EARIE), European Winter Meeting of the Econometric Society (EWMES); Seminars: MInt Seminar at the University of Amsterdam, Economics Seminar at the Vrije Universiteit Amsterdam, Econometrics Seminar at the University of Bologna, Econometrics Seminar at the University of Z\"urich. \\
+\end{entries}
+
+\cvsection{SOFTWARE SKILLS}
+R, Matlab, Python, Stata
+
+\cvsection{LANGUAGES}
+German: Native Speaker; Spanish: Native Speaker; English: Fluent; French: Confident; Dutch: Beginner
+
+\end{document}
